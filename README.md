@@ -1,4 +1,4 @@
-# CustodIA · Ciberseguridad y Control sobre Sistemas de Agentes IA en  SO Distribuidos en Operaciones de Hoteleria Global 
+# CustodIA · Ciberseguridad y Control sobre Sistemas de Agentes IA / SO Distribuidos en Operaciones de Hoteleria Global 
 
 Sistema de control para Agentes de IA en Sistemas Operativos Distribuidos  con operaciones en Hotelería Global : VERIFICA INDETIFICACION decide PERMITIR, APROBAR (una persona) o BLOQUEAR cada acción antes de que toque reservas, cerraduras, climatización o cobros.
 
