@@ -21,6 +21,7 @@ python -m custodia.cli
 ``bash
 python -m custodia.app    # abrir http://127.0.0.1:8000
 ```
+<img width="540" height="387" alt="image" src="https://github.com/user-attachments/assets/21d001be-ac13-4cb0-b789-3b5389c801d4" />
 
 <img width="736" height="391" alt="image" src="https://github.com/user-attachments/assets/3fa05d80-00a6-4f16-b414-f767c6cb2b28" />
 
