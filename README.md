@@ -23,8 +23,6 @@ pytest -q
 python -m custodia.cli
 ```
 
-![Salida de la demo](docs/demo.png)
-
 <p align="center">
   <img width="736" height="391" alt="Prueba de seguridad y métricas de control CustodIA" src="https://github.com/user-attachments/assets/3fa05d80-00a6-4f16-b414-f767c6cb2b28" />
 </p>
