@@ -45,6 +45,6 @@ Cada persona u organización puede adaptar el prototipo bajo licencia MIT reempl
 **Carlos Gallardo**  
 Cybersecurity IA Systems - Inteligencia Estratégica y Corporativa
 
-Desarrollado en base a registros en ciberseguridad con sistema de registros **BRECHAR Argentina**.
+Este trabajo toma como base registros de ciberseguridad gestionados con BRECHAR Argentina – Banco de Datos Públicos bajo normativas  SIGEN  – Registros en Auditorias Publicas Diciembre 2026
 
 #Ciberseguridad #AgentesIA #AISecurity #SistemasDistribuidos #GobernanzaIA #BRECHAR
