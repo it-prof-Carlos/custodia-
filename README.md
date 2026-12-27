@@ -22,7 +22,8 @@ pytest -q
 python -m custodia.cli
 ```
 
-<img width="758" height="412" alt="Captura de pantalla 2026-12-27 173056" src="https://github.com/user-attachments/assets/880fae68-c18a-4476-a312-87eb2e09e070" />
+<img width="763" height="410" alt="Captura de pantalla 2026-12-27 173544" src="https://github.com/user-attachments/assets/0d014269-133c-4b7a-964f-ac345bdce332" />
+
 
 ## Panel web
 
