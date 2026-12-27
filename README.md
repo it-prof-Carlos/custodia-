@@ -4,9 +4,8 @@ Sistema de control para Agentes de IA en Sistemas Operativos Distribuidos con op
 
 > Proyecto independiente, sin relación con ninguna cadena, marca u organismo.
 
-<p align="center">
-  <img width="540" height="387" alt="Agentes de IA y consola de control" src="https://github.com/user-attachments/assets/21d001be-ac13-4cb0-b789-3b5389c801d4" />
-</p>
+<img width="522" height="325" alt="Captura de pantalla 2026-12-27 172703" src="https://github.com/user-attachments/assets/e99a55de-1967-4950-bcbe-0a72c8ad1379" />
+
 
 ## Instalar y probar
 
@@ -23,9 +22,7 @@ pytest -q
 python -m custodia.cli
 ```
 
-<p align="center">
-  <img width="736" height="391" alt="Prueba de seguridad y métricas de control CustodIA" src="https://github.com/user-attachments/assets/3fa05d80-00a6-4f16-b414-f767c6cb2b28" />
-</p>
+<img width="758" height="412" alt="Captura de pantalla 2026-12-27 173056" src="https://github.com/user-attachments/assets/880fae68-c18a-4476-a312-87eb2e09e070" />
 
 ## Panel web
 
